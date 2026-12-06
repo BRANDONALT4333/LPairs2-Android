@@ -1,6 +1,6 @@
 # LPairs2 for Android (unofficial port)
 
-An unofficial Android port of **LPairs2** (specifically lpairs2-2.3.2.tar.gz), a classic memory (pairs) game with animal pictures, originally written for Linux by Michael Speck. The game itself is unchanged: same rules, same modes, same sounds and artwork. This project wraps the original C++/SDL2 code in an Android app and adjusts it for touch screens.
+An unofficial Android port of **LPairs2** (specifically version 2.3.2), a classic memory (pairs) game with animal pictures, originally written for Linux by Michael Speck. The game itself is unchanged: same rules, same modes, same sounds and artwork. This project wraps the original C++/SDL2 source code from lpairs2-2.3.2.tar.gz in an Android app and adjusts it for touch screens.
 
 ## Creator Notes
 
