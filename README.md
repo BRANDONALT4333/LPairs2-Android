@@ -6,7 +6,7 @@ An unofficial Android port of **LPairs2** (specifically version 2.3.2), a classi
 
 Good thinking, you do not need to configure anything manually, just download the `lpairs2android.apk` file and start playing on your phone! If you are fearful that the APK is dangerous, the source code is here to tell you that it isn't, so go on, have fun!
 
-> If you want to build this locally, scroll down for instructions.
+> If you want to build this locally, ignore this & scroll down for instructions.
 
 ## Creator Notes
 
