@@ -83,13 +83,13 @@ If you add or remove theme files, regenerate `app/src/main/assets/manifest.txt` 
 
 ## License
 
-The game code is licensed under the **GNU General Public License, version 3 or later**, the same as the original LPairs2. See `COPYING`. The complete corresponding source of this port is this repository.
+The game code is licensed under the **GNU General Public License, version 3 or later**, the original LPairs2 was under **version 2 or later** which is why I put it under **version 3  or later**.. See `LICENSE`. The complete corresponding license of this port is this repository.
 
-The artwork, fonts and sounds come from several sources under different licenses. **Their attribution is in `app/src/main/assets/themes/Standard/CREDITS`; please keep that file with any redistribution.** In summary:
+The artwork, fonts and sounds come from several sources under different licenses. **Their attribution is in `app/src/main/assets/themes/Standard/CREDITS`; please keep that file with any redistribution or modification of this game.** In summary:
 
 - Fonts: Source Sans Pro, SIL Open Font License
 - Backgrounds: public domain
-- Animal pictures: from Wikipedia and its contributors, under CC-BY, CC-BY-SA, GFDL and public-domain terms, as listed per image in `CREDITS`
+- Animal pictures: from Wikipedia and its contributors, under CC-BY, CC-BY-SA, GNU Free Documentation License, and public-domain terms, as listed per image in `CREDITS`
 - Card images and sounds: public domain
 
 The picture files in this repository were re-encoded as baseline JPEG (see "What is different"); the image content was not edited.
