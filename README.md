@@ -50,7 +50,9 @@ All game modes have been played through and work on every device below. Game, so
 
 This is a small test group, so other devices may behave differently. If you find a problem, please open an issue and include your device model and Android version. The APK is built for `arm64-v8a`, `armeabi-v7a` and `x86_64`; the 32-bit ARM build (`armeabi-v7a`) has not been tested on a real device.
 
-## Building
+## Building the game manually.
+
+If you are willing to build the game manually, here are the instructions below.
 
 Requirements: Android SDK platform 35, build-tools 35.0.0, NDK 27.2.12479018, CMake 3.22.1, JDK 17 or newer, about 5 GB of free disk space, and an internet connection for the first build.
 
