@@ -1,5 +1,7 @@
 # LPairs2 for Android (unofficial port)
 
+<img width="1920" height="1080" alt="♡" src="https://github.com/user-attachments/assets/47e1c3b1-314d-47c3-b8fc-1d33cbca0553" />
+
 An unofficial Android port of **LPairs2** (specifically version 2.3.2), a classic memory (pairs) game with animal pictures, originally written for Linux by Michael Speck. The game itself is unchanged: same rules, same modes, same sounds and artwork, same game, same EVERYTHING! Since this project is open sourced, we did not need to reverse engineer anything at all. This project wraps the original C++/SDL2 source code from `lpairs2-2.3.2.tar.gz` in an Android app and adjusts it for touch screens.
 
 ## Ok, I lwk do not gaf about source code and gradle or whatever ok. i am not a nerd like you. Just tell me how to play. lol
