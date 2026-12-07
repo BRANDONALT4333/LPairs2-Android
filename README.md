@@ -1,4 +1,4 @@
-                                          # LPairs2 for Android (unofficial port)
+# <h1 align="center">LPairs2 for Android (unofficial port)</h1>
 
 <img width="1920" height="1080" alt="♡" src="https://github.com/user-attachments/assets/47e1c3b1-314d-47c3-b8fc-1d33cbca0553" />
 
